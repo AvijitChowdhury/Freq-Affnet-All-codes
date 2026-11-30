@@ -1,0 +1,13 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+torch>=2.1
+numpy
+scipy
+librosa>=0.10
+soundfile
+pillow
+opencv-python-headless
+matplotlib
+scikit-learn==1.6.1   # same version as Kaggle, which pickled pca_svm.joblib
+joblib

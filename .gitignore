@@ -1,0 +1,32 @@
+# data and large artifacts
+data/*
+!data/README.md
+*.wav
+*.mp3
+*.npy
+*.npz
+*.pt
+*.pth
+*.joblib
+*.zip
+freqaffnet_out/
+cache/
+out/
+!webapp/backend/models/legacy_cnn/best_bojnord_model.pth
+!webapp/backend/models/fnl_cnn/fnl_cnn_*.pt
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Node
+node_modules/
+webapp/frontend/build/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Real-Time Acoustic Fault Diagnosis of Induction Motors Using Freq-AFFNet"
+authors:
+  - family-names: Chowdhury
+    given-names: Avijit
+    affiliation: "Chittagong University of Engineering & Technology (CUET)"
+  - family-names: Islam
+    given-names: "Md. Saiful"
+    affiliation: "Chittagong University of Engineering & Technology (CUET)"
+  - family-names: Salam
+    given-names: Bodius
+    affiliation: "Chittagong University of Engineering & Technology (CUET)"
+  - family-names: Zabin
+    given-names: Mahe
+    affiliation: "Woosong University"
+license: MIT
+repository-code: "https://github.com/AvijitChowdhury/Freq-AFFNet"

@@ -1,0 +1,17 @@
+{
+ "dataset_name": "Bojnord motor",
+ "classes": [
+  "Bearing",
+  "BlockedFan",
+  "Blocking the rotor",
+  "BrokenBar",
+  "Normal",
+  "ShortCircuit"
+ ],
+ "test_segments": 141,
+ "test_files_fold": 0,
+ "test_accuracy": 0.950354609929078,
+ "test_macro_f1": 0.9270844736361977,
+ "softmax_accuracy": 0.9574468085106383,
+ "epochs_run": 49
+}

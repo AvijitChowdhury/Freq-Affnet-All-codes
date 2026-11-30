@@ -1,0 +1,13 @@
+{
+ "dataset_name": "MIMII pump -6 dB id_04",
+ "classes": [
+  "normal",
+  "abnormal"
+ ],
+ "test_segments": 1610,
+ "test_files_fold": 0,
+ "test_accuracy": 0.9857142857142858,
+ "test_macro_f1": 0.9672422349588958,
+ "softmax_accuracy": 0.984472049689441,
+ "epochs_run": 21
+}
